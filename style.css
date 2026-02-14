@@ -1,0 +1,221 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #f6f9ff, #eef2ff);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+nav.scrolled {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  padding: 8px 14px;
+  transition: all 0.3s ease;
+  border-radius: 20px;
+}
+
+.nav-links a:hover {
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+  color: white;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2, #ff758c);
+  background-size: 200% 200%;
+  animation: gradientMove 8s ease infinite;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 70px;
+}
+
+@keyframes gradientMove {
+  0% { background-position: left; }
+  50% { background-position: right; }
+  100% { background-position: left; }
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+.btn {
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #ffcc70, #ff8c42);
+  color: #000;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-4px) scale(1.05);
+  background: linear-gradient(90deg, #ff8c42, #ffcc70);
+}
+
+/* ===== COMMON SECTIONS ===== */
+section {
+  padding: 90px 40px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #667eea, #ff758c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== ABOUT ===== */
+#about {
+  background: linear-gradient(120deg, #ffffff, #f9faff);
+  border-radius: 15px;
+}
+
+#about p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.05rem;
+  color: #555;
+}
+
+/* ===== SKILLS ===== */
+.skill-box {
+  margin-top: 25px;
+}
+
+.skill-box span {
+  margin: 10px;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #43e97b, #38f9d7);
+  color: white;
+  border-radius: 25px;
+  display: inline-block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.skill-box span:hover {
+  transform: scale(1.1);
+  background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
+/* ===== INTERNSHIP TASKS ===== */
+.projects {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.task-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.task-card {
+  background: linear-gradient(145deg, #ffffff, #f3f6ff);
+  border-radius: 14px;
+  padding: 32px;
+  text-align: left;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid;
+  border-image: linear-gradient(90deg, #667eea, #ff758c) 1;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+.task-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #667eea, #ff758c);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.task-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  color: #1e1e2f;
+}
+
+.task-card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  nav {
+    padding: 15px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  section {
+    padding: 70px 20px;
+  }
+}
